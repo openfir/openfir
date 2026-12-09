@@ -221,3 +221,7 @@ Every core protocol mechanism and every native user interface in OpenFIR v2.0 wa
 ## License
 
 Copyright (c) 2026 The OpenFIR Authors (`openfir`). Licensed under the **Apache License, Version 2.0**. See [`LICENSE`](LICENSE), [`NOTICE`](NOTICE), and [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md).
+
+## ⚡ Sister Project
+
+Love zero-dependency speed obsession? Check out our sub-14KB, zero-framework CV engine & 6-second HR speedrun: **[fastest.cv](https://fastest.cv)** ([`openfir/fastest.cv`](https://github.com/openfir/fastest.cv))!
